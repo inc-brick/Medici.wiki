@@ -22,5 +22,6 @@ create user 'medici'@'localhost' identified by 'medici_local';
 alter user 'medici'@"localhost" identified with mysql_native_password by 'medici_local';  
 flush privileges;  
 grant all privileges on `medici_master`.* to 'medici'@'localhost';  
+grant all privileges on `medici_user`.* to 'medici'@'localhost';  
 flush privileges;  
 ```
